@@ -27,7 +27,8 @@ body{
   width: 90%;
   max-inline-size: 1200px;
   margin-inline: auto;
-  padding: 20px 0;
+  padding: 20px 10px;
+  overflow-x: auto;
 }
 .container table{
     width: 100%;
